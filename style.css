@@ -7,9 +7,9 @@
   --gold:#f0b45a;
   --gold-d:#d99535;
   --ink:#1b2a3a;
-  --mute:#526374;
-  --bg:#f3f7f9;
-  --alt:#e6eff2;
+  --mute:#46576a;
+  --bg:#eaf2f5;
+  --alt:#dce9ee;
   --line:#dce6e9;
   --r:14px;
   --r-sm:10px;
@@ -152,7 +152,7 @@ dialog::backdrop{background:rgba(10,30,50,.62);backdrop-filter:blur(3px)}
 .cta-band .btn:hover{color:var(--navy)}
 
 /* Sub-page hero & breadcrumb */
-.page-hero{padding:clamp(36px,6vw,64px) 0;background:linear-gradient(135deg,#eaf3f5,#dce8ed);border-bottom:1px solid var(--line)}
+.page-hero{padding:clamp(36px,6vw,64px) 0;background:linear-gradient(135deg,#dfebf0,#d0dfe7);border-bottom:1px solid var(--line)}
 .page-hero h1{margin-bottom:.4em}
 .page-hero p:not(.eyebrow){max-width:70ch;color:var(--mute);font-size:1.12rem;margin-bottom:0}
 .breadcrumb{display:flex;gap:8px;flex-wrap:wrap;color:var(--mute);font-size:.92rem;margin-bottom:18px}
@@ -229,10 +229,10 @@ dialog::backdrop{background:rgba(10,30,50,.62);backdrop-filter:blur(3px)}
   position:relative;
   border-block:1px solid var(--line);
   background:
-    radial-gradient(circle at 10% 0%, rgba(15,118,110,.14), transparent 40%),
-    radial-gradient(circle at 90% 100%, rgba(240,180,90,.16), transparent 44%),
-    repeating-linear-gradient(135deg, rgba(16,42,67,.045) 0 1px, transparent 1px 16px),
-    linear-gradient(160deg,#e4eef2,#d4e3e9);
+    radial-gradient(circle at 10% 0%, rgba(15,118,110,.16), transparent 40%),
+    radial-gradient(circle at 90% 100%, rgba(240,180,90,.18), transparent 44%),
+    repeating-linear-gradient(135deg, rgba(16,42,67,.06) 0 1px, transparent 1px 16px),
+    linear-gradient(160deg,#dbe8ee,#c8dbe4);
 }
 .soft-band>.container{position:relative;z-index:1}
 .soft-band .card,.soft-band .product-row,.soft-band .contact-card{border-color:#cddfe1}
@@ -244,6 +244,26 @@ dialog::backdrop{background:rgba(10,30,50,.62);backdrop-filter:blur(3px)}
 .order-form-wrap::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--teal),var(--gold))}
 #order-form input,#order-form select,#order-form textarea{background:#edf5f7;border-color:#c9dade}
 #order-form input:focus,#order-form select:focus,#order-form textarea:focus{background:#fff}
+
+/* Tinted paper surfaces instead of stark white */
+body{
+  background-color:var(--bg);
+  background-image:radial-gradient(rgba(16,42,67,.06) 1px,transparent 1px);
+  background-size:24px 24px;
+}
+.card,.product-row,.contact-card,.steps li,.features li{
+  background:linear-gradient(160deg,#eef5f8,#dfeaf0);
+  border-color:#bfd4da;
+}
+.card:hover{border-color:#8fb9b5}
+.card img,.product-media img{background:#dce9ee}
+.table-wrap{background:linear-gradient(160deg,#eef5f8,#e1ecf1)}
+.compare thead th{background:#dbe8ee}
+.order-summary{background:linear-gradient(160deg,#e6f1f5,#d6e6ed);border-color:#b6cdd5}
+.order-form-wrap{background:linear-gradient(160deg,#f0f7f9,#e2edf2);border-color:#b6cdd5}
+#order-form input,#order-form select,#order-form textarea{background:#e6f1f4;border-color:#bdd3da}
+#order-form input:focus,#order-form select:focus,#order-form textarea:focus{background:#f7fbfc}
+.btn.ghost{background:rgba(255,255,255,.45)}
 
 @media (max-width:980px){
   .hero-grid,.split{grid-template-columns:1fr}
