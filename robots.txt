@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nightwatchman17.github.io/gas-stove-store/sitemap.xml

@@ -1,0 +1,19 @@
+# Private backend receiver (contains order-collection logic)
+google-apps-script.gs
+
+# Secrets and local environment
+.env
+.env.*
+
+# Logs and OS/editor junk
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Dependencies / build output (not used by this static site)
+node_modules/
+dist/
+build/
