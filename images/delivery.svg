@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="সারা বাংলাদেশে হোম ডেলিভারি">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#eef5f6"/><stop offset="1" stop-color="#dbe9ec"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g)"/>
+  <path d="M0 228h400" stroke="#0f766e" stroke-opacity=".25" stroke-width="3" stroke-dasharray="14 12"/>
+  <rect x="48" y="102" width="196" height="106" rx="12" fill="#0f766e"/>
+  <rect x="244" y="132" width="104" height="76" rx="12" fill="#102a43"/>
+  <path d="M262 148h48v26h-48z" fill="#bcd9e4" opacity=".75"/>
+  <rect x="62" y="116" width="76" height="58" rx="8" fill="#f0b45a" opacity=".9"/>
+  <path d="M100 126c-7 9-9 15-5 20 3 3 8 3 11 0 5-5 2-12-4-18 1 7-1 9-3 7-2-2-1-5 1-9z" fill="#102a43"/>
+  <rect x="152" y="118" width="74" height="8" rx="4" fill="#fff" opacity=".7"/>
+  <rect x="152" y="136" width="54" height="8" rx="4" fill="#fff" opacity=".45"/>
+  <rect x="152" y="154" width="64" height="8" rx="4" fill="#fff" opacity=".45"/>
+  <g fill="#1b2a3a"><circle cx="116" cy="214" r="24"/><circle cx="292" cy="214" r="24"/></g>
+  <g fill="#dce6ee"><circle cx="116" cy="214" r="9"/><circle cx="292" cy="214" r="9"/></g>
+</svg>

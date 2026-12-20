@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="আমাদের দোকান ও কর্মক্ষেত্র">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9f2f2"/><stop offset="1" stop-color="#d4e5e6"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g)"/>
+  <rect x="52" y="74" width="296" height="46" rx="6" fill="#0f766e"/>
+  <path d="M52 120h296v12H52z" fill="#0a5852"/>
+  <g fill="#f0b45a"><path d="M58 74h28v46H58zM138 74h28v46h-28zM218 74h28v46h-28zM298 74h28v46h-28z"/></g>
+  <rect x="68" y="132" width="264" height="126" rx="8" fill="#fff"/>
+  <rect x="84" y="146" width="92" height="70" rx="6" fill="#e4eef0"/>
+  <rect x="222" y="146" width="94" height="70" rx="6" fill="#e4eef0"/>
+  <rect x="96" y="158" width="68" height="46" rx="5" fill="#415265"/>
+  <circle cx="118" cy="180" r="11" fill="#1d2b3a"/><circle cx="144" cy="180" r="11" fill="#1d2b3a"/>
+  <path d="M118 173c-5 6-6 10-3 13 2 2 5 2 7 0 3-3 1-7-3-11 1 4-1 6-2 4-1-1 0-3 1-6z" fill="#f0b45a"/>
+  <path d="M144 173c-5 6-6 10-3 13 2 2 5 2 7 0 3-3 1-7-3-11 1 4-1 6-2 4-1-1 0-3 1-6z" fill="#f0b45a"/>
+  <rect x="68" y="222" width="264" height="14" rx="4" fill="#102a43"/>
+  <rect x="68" y="236" width="264" height="22" fill="#2b3a4a"/>
+  <circle cx="200" cy="222" r="10" fill="#0f766e"/>
+</svg>

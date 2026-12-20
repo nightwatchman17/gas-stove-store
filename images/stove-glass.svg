@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="২ বার্নার গ্লাস টপ গ্যাস চুলা">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8f1f7"/><stop offset="1" stop-color="#d5e4ec"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3b4c5e"/><stop offset="1" stop-color="#172431"/></linearGradient>
+    <linearGradient id="f" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#f0b45a"/><stop offset="1" stop-color="#e2703a"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g)"/>
+  <ellipse cx="200" cy="252" rx="140" ry="14" fill="#102a43" opacity=".08"/>
+  <rect x="48" y="112" width="304" height="126" rx="16" fill="#2b3a4a"/>
+  <rect x="58" y="94" width="284" height="112" rx="14" fill="url(#glass)"/>
+  <path d="M74 104h252l-40 44H114z" fill="#fff" opacity=".07"/>
+  <g fill="#0d1823"><circle cx="140" cy="150" r="38"/><circle cx="260" cy="150" r="38"/></g>
+  <g fill="#2b3d4f"><circle cx="140" cy="150" r="27"/><circle cx="260" cy="150" r="27"/></g>
+  <g fill="url(#f)">
+    <path d="M140 126c-11 13-14 22-7 30 4 5 13 5 18 0 7-8 3-18-6-27 2 10-2 14-5 11-3-3-2-8 0-14z"/>
+    <path d="M260 126c-11 13-14 22-7 30 4 5 13 5 18 0 7-8 3-18-6-27 2 10-2 14-5 11-3-3-2-8 0-14z"/>
+  </g>
+  <g fill="#c9d6e2"><circle cx="120" cy="222" r="8"/><circle cx="280" cy="222" r="8"/></g>
+  <g fill="#102a43" opacity=".3"><circle cx="120" cy="222" r="3"/><circle cx="280" cy="222" r="3"/></g>
+</svg>
