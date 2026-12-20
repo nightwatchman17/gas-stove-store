@@ -224,6 +224,27 @@ dialog::backdrop{background:rgba(10,30,50,.62);backdrop-filter:blur(3px)}
 .footer-links a:hover{color:var(--gold)}
 .copy{border-top:1px solid rgba(255,255,255,.12);padding-top:16px}
 
+/* Soft textured surfaces for content-heavy sections */
+.soft-band{
+  position:relative;
+  border-block:1px solid var(--line);
+  background:
+    radial-gradient(circle at 10% 0%, rgba(15,118,110,.09), transparent 38%),
+    radial-gradient(circle at 90% 100%, rgba(240,180,90,.11), transparent 42%),
+    repeating-linear-gradient(135deg, rgba(16,42,67,.025) 0 1px, transparent 1px 16px),
+    linear-gradient(160deg,#f6fafb,#eaf2f5);
+}
+.soft-band>.container{position:relative;z-index:1}
+.soft-band .card,.soft-band .product-row,.soft-band .contact-card{border-color:#cddfe1}
+.soft-band .section-head .eyebrow{color:var(--teal-d)}
+
+/* Order panels sit on the tinted band with a little depth */
+.order-summary{background:linear-gradient(180deg,#fff,#f5fafb);border-color:#c9dcdf}
+.order-form-wrap{position:relative;overflow:hidden;background:linear-gradient(180deg,#fff,#fafcfe);border-color:#c9dcdf}
+.order-form-wrap::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--teal),var(--gold))}
+#order-form input,#order-form select,#order-form textarea{background:#f8fbfc}
+#order-form input:focus,#order-form select:focus,#order-form textarea:focus{background:#fff}
+
 @media (max-width:980px){
   .hero-grid,.split{grid-template-columns:1fr}
   .product-row{grid-template-columns:200px 1fr}
