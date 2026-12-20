@@ -7,9 +7,9 @@
   --gold:#f0b45a;
   --gold-d:#d99535;
   --ink:#1b2a3a;
-  --mute:#607080;
-  --bg:#fff;
-  --alt:#f4f8f9;
+  --mute:#526374;
+  --bg:#f3f7f9;
+  --alt:#e6eff2;
   --line:#dce6e9;
   --r:14px;
   --r-sm:10px;
@@ -152,7 +152,7 @@ dialog::backdrop{background:rgba(10,30,50,.62);backdrop-filter:blur(3px)}
 .cta-band .btn:hover{color:var(--navy)}
 
 /* Sub-page hero & breadcrumb */
-.page-hero{padding:clamp(36px,6vw,64px) 0;background:linear-gradient(135deg,#f7fbfb,var(--alt));border-bottom:1px solid var(--line)}
+.page-hero{padding:clamp(36px,6vw,64px) 0;background:linear-gradient(135deg,#eaf3f5,#dce8ed);border-bottom:1px solid var(--line)}
 .page-hero h1{margin-bottom:.4em}
 .page-hero p:not(.eyebrow){max-width:70ch;color:var(--mute);font-size:1.12rem;margin-bottom:0}
 .breadcrumb{display:flex;gap:8px;flex-wrap:wrap;color:var(--mute);font-size:.92rem;margin-bottom:18px}
@@ -229,20 +229,20 @@ dialog::backdrop{background:rgba(10,30,50,.62);backdrop-filter:blur(3px)}
   position:relative;
   border-block:1px solid var(--line);
   background:
-    radial-gradient(circle at 10% 0%, rgba(15,118,110,.09), transparent 38%),
-    radial-gradient(circle at 90% 100%, rgba(240,180,90,.11), transparent 42%),
-    repeating-linear-gradient(135deg, rgba(16,42,67,.025) 0 1px, transparent 1px 16px),
-    linear-gradient(160deg,#f6fafb,#eaf2f5);
+    radial-gradient(circle at 10% 0%, rgba(15,118,110,.14), transparent 40%),
+    radial-gradient(circle at 90% 100%, rgba(240,180,90,.16), transparent 44%),
+    repeating-linear-gradient(135deg, rgba(16,42,67,.045) 0 1px, transparent 1px 16px),
+    linear-gradient(160deg,#e4eef2,#d4e3e9);
 }
 .soft-band>.container{position:relative;z-index:1}
 .soft-band .card,.soft-band .product-row,.soft-band .contact-card{border-color:#cddfe1}
 .soft-band .section-head .eyebrow{color:var(--teal-d)}
 
 /* Order panels sit on the tinted band with a little depth */
-.order-summary{background:linear-gradient(180deg,#fff,#f5fafb);border-color:#c9dcdf}
-.order-form-wrap{position:relative;overflow:hidden;background:linear-gradient(180deg,#fff,#fafcfe);border-color:#c9dcdf}
+.order-summary{background:linear-gradient(180deg,#f7fbfc,#e6f0f3);border-color:#bfd2d8}
+.order-form-wrap{position:relative;overflow:hidden;background:linear-gradient(180deg,#fbfdfe,#ecf4f7);border-color:#bfd2d8}
 .order-form-wrap::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--teal),var(--gold))}
-#order-form input,#order-form select,#order-form textarea{background:#f8fbfc}
+#order-form input,#order-form select,#order-form textarea{background:#edf5f7;border-color:#c9dade}
 #order-form input:focus,#order-form select:focus,#order-form textarea:focus{background:#fff}
 
 @media (max-width:980px){
