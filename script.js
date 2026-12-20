@@ -1,7 +1,7 @@
 'use strict';
 
 // Paste your Google Apps Script Web App URL here (see README.md)
-const SHEET_URL = 'PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE';
+const SHEET_URL = 'https://script.google.com/macros/s/AKfycbx1qnBJpizA9NCGigfBwXsIadABgqyP8eLc-3aTcnqihSItWC12ZmKNw0gI8Roa2ohF/exec';
 
 const dialog = document.getElementById('order-dialog');
 const form = document.getElementById('order-form');
